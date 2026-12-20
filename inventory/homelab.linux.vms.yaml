@@ -32,7 +32,7 @@ compose:
 keyed_groups:
   - key: folder
     separator: ""
-  - key: tags
+  - key: tags.values()
     separator: ''
     # prefix: folder
 # - key: summary.runtime.powerState

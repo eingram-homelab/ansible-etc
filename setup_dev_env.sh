@@ -14,3 +14,4 @@ git clone git@github.com:eingram-homelab/ansible-col-pihole.git ~/github/ansible
 git clone git@github.com:eingram-homelab/ansible-col-vsphere.git ~/github/ansible/collections/ansible_collections/eingram23/vsphere
 git clone git@github.com:eingram-homelab/ansible-col-gcp.git ~/github/ansible/collections/ansible_collections/eingram23/gcp
 
+pip install --upgrade pyvmomi vmware-vcenter vmware-vapi-common-client hvac pip-system-certs
